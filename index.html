@@ -1,248 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <title>Sneakers.com</title>
-    
-</head> 
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Thread | Knitted, not glued</title>
+<meta name="description" content="A knitted shoe shop page where a ball of yarn rolls along and leaves a shoe behind as you scroll.">
+<link rel="icon" href="img/home.webp">
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">One Thread</a>
+  <nav aria-label="Main"><a href="#make">The yarn</a><a href="#menu">Shoes</a><a href="#about">Wash</a><a href="#find">Mend</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<svg id="big" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#f59a6c"/><g fill="none" stroke="#e2571e" stroke-width="5" stroke-linecap="round"><path d="M18 60Q100 20 186 78M8 86Q100 44 194 108M6 112Q96 70 188 136"/><path d="M60 14Q26 100 74 190M84 6Q50 100 100 195M110 6Q78 96 128 190"/><path d="M150 20Q190 100 120 192M170 36Q200 110 146 184"/></g></svg>
+  <h1><span><i>Knitted,</i></span> <span><i>not glued</i></span></h1>
+  <div class="prod"><img src="img/home.webp" alt="A knitted grey running shoe with an orange stripe" width="900" height="451"></div>
+  <div class="say"><p>Twelve shoes, each one knitted in a single piece. No seams, no scratchy bits.</p><a class="btn" href="#menu">See the shoes</a></div>
+</div></section>
 
-    <header class="l-header" id="header">
-    <nav class="nav bd-grid">
-          <div class="nav_toggle" id= "nav-toggle">
-            <i class='bx bxs-grid'></i>
-          </div>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="knit"><div class="ghost"><img src="img/home.webp" alt="" width="900" height="451"></div><div class="done"><img src="img/home.webp" alt="" width="900" height="451"></div><svg id="tail" viewBox="0 0 600 340"><path d="" fill="none" stroke="#e2571e" stroke-width="7" stroke-linecap="round"/></svg><svg id="ball" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#e2571e"/><g fill="none" stroke="#b83f0f" stroke-width="5" stroke-linecap="round"><path d="M18 60Q100 20 186 78M8 86Q100 44 194 108M6 112Q96 70 188 136"/><path d="M60 14Q26 100 74 190M84 6Q50 100 100 195M110 6Q78 96 128 190"/><path d="M150 20Q190 100 120 192M170 36Q200 110 146 184"/></g></svg><b id="rows2">0 rows</b></div></div>
+  <div><h2>From one end to the other</h2><ol id="steps">
+    <li><h3>Start at the heel</h3><p>Forty loops, close together. This part holds you.</p></li>
+    <li><h3>Then the stripe</h3><p>Orange, because grey was getting lonely.</p></li>
+    <li><h3>Now the laces</h3><p>They sit in the yarn, so they stay put.</p></li>
+    <li><h3>Stop at the toe</h3><p>Loose here. Toes like some air. Cut the thread.</p></li>
+  </ol></div>
+</div></div></section>
 
-          <a href="#" class="nav_logo">Roby</a>
-          <div class="nav_menu" id="nav-menu">
-            <ul class="nav_list">
-              <li class="nav_item"><a href="#home" class="nav_link active">Home</a></li>
-              <li class="nav_item"><a href="#featured" class="nav_link">Featured</a></li>
-              <li class="nav_item"><a href="#women" class="nav_link">Women</a></li>
-              <li class="nav_item"><a href="#new" class="nav_link">New</a></li>
-              <li class="nav_item"><a href="#footer_box" class="nav_link">Contact Us</a></li>              
-            </ul>
-          </div>
-          <div class="nav_shop">
-            <i class='bx bx-shopping-bag'></i>
-          </div>
-    </nav>
-    </header>
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Shoes</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-    <main class="l-main">
-      <section class="home" id="home">
-       <div class="home_container bd-grid">
-          <div class="home_sneaker">
-            <div class="home_shape"></div>
-            <img src="img/imghome.png" alt="" class="home_img">
-            
-          </div>
-          <div class="home_data">
-            <span class="home_new">New in</span>
-            <h1 class="home_title">YEEZY BOOST<br> SPLY - 350</h1>
-            <p class="home_description">Explore the new collections of sneakers</p>
-            <a href="#" class="button">Explore now</a>
-          </div>
-        </div>
-      </section>
-      <section class="featured section" id="featured">
-        <h2 class="section-title">FEATURED</h2>
-        <div class="featured_container bd-grid">
-          <article class="sneaker">
-            <div class="sneaker_sale">Sale</div>
-            <img src="img/featured1.png" alt="" class="sneaker_img">
-            <span class="sneaker_name">Nike Jordan</span>
-            <span class="sneaker_preci">₹12,000</span>
-            <a href="" class="bittone=light">Add to Cart <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-          </article>
-          <article class="sneaker">
-            <div class="sneaker_sale">Sale</div>
-            <img src="img/featured2.png" alt="" class="sneaker_img">
-            <span class="sneaker_name">Nike Free RN</span>
-            <span class="sneaker_preci">₹12,000</span>
-            <a href="" class="bittone=light">Add to Cart <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-          </article>
-          <article class="sneaker">
-            <div class="sneaker_sale">Sale</div>
-            <img src="img/featured3.png" alt="" class="sneaker_img">
-            <span class="sneaker_name">Nike Free RN</span>
-            <span class="sneaker_preci">₹12,000</span>
-            <a href="" class="bittone=light">Add to Cart <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-          </article>
-        </div>
-      </section>
-
-      <section clss="collection section">
-        <div class="collection_container bd-grid">
-          <div class="collection_card">
-            <div class="collection_data">
-              <h3 class="collection_name">Nike</h3>
-              <p class="collection_description">New collection 2024</p>
-              <a href="#" class="button-light">Buy now <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-
-            </div>
-            <img src="img/collection1.png" alt="" class="collection_image">
-          </div>
-          <div class="collection_card">
-            <div class="collection_data">
-              <h3 class="collection_name">Addidas</h3>
-              <p class="collection_description">New collection 2024</p>
-              <a href="#" class="button-light">Buy now <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-
-            </div>
-            <img src="img/collection2.png" alt="" class="collection_image">
-          </div>
-          
-        </div>
-        
-      </section>
-      <section class="women section" id="women">
-        <h2 class="section-title">WOMEN SNEAKER</h2>
-        <div class="women_container bd-grid">
-          <article class="sneaker">
-            <div class="sneaker_sale">Sale</div>
-            <img src="img/women1.png" alt="" class="sneaker_img">
-            <span class="sneaker_name">Nike Free TR</span>
-            <span class="sneaker_preci">₹15,000</span>
-            <a href="" class="bittone=light">Add to Cart <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-          </article>
-          <article class="sneaker">
-            <div class="sneaker_sale">Sale</div>
-            <img src="img/women2.png" alt="" class="sneaker_img">
-            <span class="sneaker_name">Nike Free TR</span>
-            <span class="sneaker_preci">₹15,000</span>
-            <a href="" class="bittone=light">Add to Cart <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-          </article>
-          <article class="sneaker">
-            <div class="sneaker_sale">Sale</div>
-            <img src="img/women3.png" alt="" class="sneaker_img">
-            <span class="sneaker_name">Nike GS Pink</span>
-            <span class="sneaker_preci">₹15,000</span>
-            <a href="" class="bittone=light">Add to Cart <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-          </article>
-          <article class="sneaker">
-            <div class="sneaker_sale">Sale</div>
-            <img src="img/women4.png" alt="" class="sneaker_img">
-            <span class="sneaker_name">Nike Get 5</span>
-            <span class="sneaker_preci">₹15,000</span>
-            <a href="" class="bittone=light">Add to Cart <i class='bx bx-right-arrow-alt button-icon' ></i></a>
-          </article>
-        </div>
-
-
-      </section>
-      <section class="offer section">
-        <div class="offer_container">
-          <div class="offer_data">
-            <h3 class="offer_title">50% OFF</h3>
-            <p class="offer_description">
-              In Addidas Superstar sneakers
-            </p>
-            <a href="#" class="button">Shop Now</a>
-          </div>
-          <img src="img/offert.png" alt="" class="offer_img">
-        </div>
-      </section>
-      <section class="new-section" id="new">
-        <h2 class="section-title">NEW COLLECTION</h2>
-      
-      <div class="new_container bd-grid">
-        <div class="new_mens">
-          <img src="img/new1.png" alt="" class="new_mens-img">
-          <h3 class="new_title">Mens Shoes</h3>
-          <span class="new_perci">From ₹6500</span>
-          <a href="#new_sneaker" class="button-light">View Collection<i class='bx bx-right-arrow-alt button-icon' ></i></a>
-        </div>
-        <div class="new_sneaker" id="new_sneaker">
-          <div class="new-sneaker-card">
-            <img src="img/new2.png" alt="" class="new_sneaker-img">
-            <div class="new_sneaker-overlay">
-              <a href="#" class="button">Add to Cart</a>  
-          </div>
-         </div>
-         <div class="new-sneaker-card">
-          <img src="img/new3.png" alt="" class="new_sneaker-img">
-          <div class="new_sneaker-overlay">
-            <a href="#" class="button">Add to Cart</a>  
-        </div>
-       </div>
-
-       <div class="new-sneaker-card">
-        <img src="img/new4.png" alt="" class="new_sneaker-img">
-        <div class="new_sneaker-overlay">
-          <a href="#" class="button">Add to Cart</a>  
-      </div>
-     </div>
-
-     <div class="new-sneaker-card">
-      <img src="img/new5.png" alt="" class="new_sneaker-img">
-      <div class="new_sneaker-overlay">
-        <a href="#" class="button">Add to Cart</a>  
-    </div>
-   </div>  
-
-        </div>
-      </div>
-    </section> 
-        <section class="newsletter section">
-          <div class="newsletter_container">
-            <div>
-              <h3 class="newsletter_title">Subscribe And Get<br>10% OFF</h3>
-              <p class="newletter_description">Get 10% discount for all product</p>
-            </div>  
-            <form action="" class="newletter_subscribe">
-              <input type="text" placeholder="@email.com" class="newletter_input">
-              <a href="#" class="button">Subscribe</a>
-            </form>
-          </div>
-        </section>
-      </main>
-      <footer class="footer section">
-        <div class="footer_conatiner bd-grid">
-          <div class="footer_box">
-            <h3 class="footer_title">Roby</h3>
-            <p class="footer_description">New Collection of shoes 2024</p>
-          </div>
-          <div class="footer_box" id="footer_box">
-            <h3 class="footer_title">EXPLORE</h3>
-           <ul>
-            <li><a href="#home" class="footer_link">Home</a></li>
-            <li><a href="#featured" class="footer_link">Featured</a></li>
-            <li><a href="#women" class="footer_link">Women</a></li>
-            <li><a href="#new" class="footer_link">New</a></li>
-           </ul>
-          </div>
-          <div class="footer_box">
-            <h3 class="footer_title">SUPPORT</h3>
-           <ul>
-            <li><a href="#" class="footer_link">Product Help</a></li>
-            <li><a href="#" class="footer_link">Customer Care</a></li>
-            <li><a href="#" class="footer_link">Authorized service</a></li>
-            
-           </ul>
-          </div>
-          <div class="footer_box">
-            <a href="#" class="footer_social"><i class='bx bxl-facebook'></i></a>
-            <a href="#" class="footer_social"><i class='bx bxl-instagram'></i></a>
-            <a href="#" class="footer_social"><i class='bx bxl-twitter'></i></a>
-            <a href="#" class="footer_social"><i class='bx bxl-google'></i></a>
-          </div>
-        </div>
-        <p class="footer_copy">&#169; 2024 Bedimcode.All right reserved</p>
-
-      </footer>
-      
-    
-
-
-    <script src="main.js"></script>
-
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Yes, in the machine</h2><p class="rise">Cold, slow, in a bag, with your towels. Take the laces out first. Dry them on a chair, never on the heater.</p><p class="rise">They come back a little fluffy. That goes away on the first walk.</p></div>
+  <div class="pic2 rise"><img src="img/legs.webp" alt="Two legs in brown trousers and dark blue knitted shoes" width="788" height="878" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/pair.webp" alt="A pair of clay coloured knitted shoes" width="900" height="643" loading="lazy"></div>
+  <div><h2 class="rise">A hole is not the end</h2><p class="rise">Send the pair back and we knit the hole shut in any colour you like. Most people ask for orange.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(41vw,656px)"><span style="--i:0">K</span><span style="--i:1">n</span><span style="--i:2">i</span><span style="--i:3">t</span></p><div class="wrap foot"><p>Do not pull that loose end.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
-
-
-
-
